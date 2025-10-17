@@ -1,10 +1,10 @@
-;; Errors
+;; Errors - Defines contract errors
 (define-constant ERR_INVALID_WITHDRAW_AMOUNT (err u100))
 (define-constant ERR_EXCEEDED_MAX_BORROW (err u101))
 (define-constant ERR_CANNOT_BE_LIQUIDATED (err u102))
 (define-constant ERR_MUST_WITHDRAW_BEFORE_NEW_DEPOSIT (err u103))
 
-;; Constants
+;; Constants - Defines constants and persistent storage
 (define-constant LTV_PERCENTAGE u70)
 (define-constant INTEREST_RATE_PERCENTAGE u10)
 (define-constant LIQUIDATION_THRESHOLD_PERCENTAGE u100)
@@ -12,8 +12,8 @@
 
 ;; Storage
 
-;; Total amount of sBTC we have as collateral for loans
-(define-data-var total-sbtc-collateral uint u0)
+;; Total amount of sBTC we have as collateral for loans - initialized to zero
+(define-data-var total-sbtc-collateral uint u0) 
 
 ;; Total amount of STX that lenders have deposited
 (define-data-var total-stx-deposits uint u1)
